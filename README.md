@@ -6,13 +6,15 @@ ZeroStutter helps you try Windows scheduling changes that can reduce CPU-related
 
 [![CI](https://github.com/Amirtheshwaran/ZeroStutter/actions/workflows/ci.yml/badge.svg)](https://github.com/Amirtheshwaran/ZeroStutter/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-blue.svg)](#requirements)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-blue.svg)](#requirements-and-boundaries)
 
 **Status: experimental.** Cyberpunk 2077 accepted and restored the default controls in a real gameplay session. Our first capture pair **did not demonstrate improvement**: the tuned capture had worse frame-time tails and different presentation conditions, so it cannot establish a tuning effect. Read the [full test report](docs/testing/2026-10-02-cyberpunk.md). Shader compilation, asset streaming, GPU saturation, drivers, thermals, and network stalls need their own fixes. No utility can promise to eliminate every kind of stutter.
 
+![Cyberpunk 2077 single uncontrolled capture pair A1 vs B1 showing frame-interval percentiles and B1 mode transitions](docs/testing/cyberpunk-2026-10-02-chart.svg)
+
 ## Start here
 
-1. Download **ZeroStutter.zip** from [Releases](https://github.com/Amirtheshwaran/ZeroStutter/releases), then extract it completely.
+1. Download the `ZeroStutter-Windows` artifact from a passing [CI workflow run](https://github.com/Amirtheshwaran/ZeroStutter/actions/workflows/ci.yml) (no tagged [GitHub Release](https://github.com/Amirtheshwaran/ZeroStutter/releases) has been published yet), or build locally with `Build-Package.ps1`. Extract **ZeroStutter.zip** completely.
 2. Start your game.
 3. Open **`ZeroStutter.exe`** and select the running game by its window title, executable, and PID.
 4. Start a session. Leave the extra CPU/core-parking experiments off for your first comparison.
@@ -98,7 +100,11 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Measure-ZeroStutter.ps
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Measure-ZeroStutter.ps1 -BaselinePath .\baseline.csv -CandidatePath .\candidate.csv -JsonPath .\comparison.json
 ```
 
-The report includes mean, p50, p95, p99, p99.9, maximum interval, and the fraction above a configurable threshold (default **33.333 ms**). For example, `-SlowFrameThresholdMs 16.667` tests a different frame budget. Lower tail intervals and fewer slow frames are useful signals; one pair of runs cannot establish causation. Alternate baseline/tuned order and collect at least three runs per configuration.
+The report includes mean, p50, p95, p99, p99.9, maximum interval, and the fraction above a configurable threshold (default **33.333 ms**). For example, `-SlowFrameThresholdMs 16.667` tests a different frame budget. Lower interval values mean shorter waits between calls. One pair of runs cannot establish causation. Before treating any change as beneficial:
+
+- Lock graphics settings, resolution, frame cap, frame generation, and foreground focus; use a repeatable camera position or built-in benchmark route.
+- Log the active Windows power plan, GPU/CPU drivers, and background workload for every capture.
+- Discard a documented warm-up period, alternate baseline/tuned order (for example A1/B1/B2/A2/A3/B3), and inspect `PresentMode` and `Dropped` warnings before comparing percentiles.
 
 ### Metric definitions
 
