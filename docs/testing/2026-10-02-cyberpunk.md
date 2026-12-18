@@ -60,6 +60,8 @@ These figures use `msBetweenPresents`: time between consecutive application Pres
 
 Every recorded valid interval was retained, including the long intervals. There was no outlier trimming, scene cropping, or removal of display-mode transitions. The tuned recording's mean was 7.98% higher and its 99th percentile was 84.40% higher. Those are descriptive differences between these two recordings, not estimates of the software's effect.
 
+![Cyberpunk 2077 A1 vs B1 frame-interval percentiles and B1 mode-transition timeline](cyberpunk-2026-10-02-chart.svg)
+
 ## Why this pair cannot measure the tuning effect
 
 The display path differed substantially:

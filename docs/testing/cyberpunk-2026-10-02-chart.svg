@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<rect x="0" y="0" width="920" height="440" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="28" y="34" font-size="16" font-weight="600" fill="#1f2328">Cyberpunk 2077 (2026-10-02) — Single Uncontrolled Capture Pair (A1 vs B1)</text>
+<text x="28" y="54" font-size="12" fill="#59636e">Metric: msBetweenPresents (PresentMon 2.6.0, includes dropped presents). Confounded by presentation-mode switch &amp; 52.98% dropped rows; no efficacy claim.</text>
+<text x="64" y="80" font-size="13" font-weight="600" fill="#1f2328">Frame-interval percentiles (log scale, ms)</text>
+<line x1="64" y1="356.0" x2="424" y2="356.0" stroke="#eaeef2" stroke-width="1"/>
+<text x="56" y="360.0" font-size="11" fill="#59636e" text-anchor="end">1</text>
+<line x1="64" y1="286.2" x2="424" y2="286.2" stroke="#eaeef2" stroke-width="1"/>
+<text x="56" y="290.2" font-size="11" fill="#59636e" text-anchor="end">5</text>
+<line x1="64" y1="256.1" x2="424" y2="256.1" stroke="#eaeef2" stroke-width="1"/>
+<text x="56" y="260.1" font-size="11" fill="#59636e" text-anchor="end">10</text>
+<line x1="64" y1="226.0" x2="424" y2="226.0" stroke="#eaeef2" stroke-width="1"/>
+<text x="56" y="230.0" font-size="11" fill="#59636e" text-anchor="end">20</text>
+<line x1="64" y1="186.2" x2="424" y2="186.2" stroke="#eaeef2" stroke-width="1"/>
+<text x="56" y="190.2" font-size="11" fill="#59636e" text-anchor="end">50</text>
+<line x1="64" y1="156.2" x2="424" y2="156.2" stroke="#eaeef2" stroke-width="1"/>
+<text x="56" y="160.2" font-size="11" fill="#59636e" text-anchor="end">100</text>
+<line x1="64" y1="116.4" x2="424" y2="116.4" stroke="#eaeef2" stroke-width="1"/>
+<text x="56" y="120.4" font-size="11" fill="#59636e" text-anchor="end">250</text>
+<line x1="64" y1="203.8" x2="424" y2="203.8" stroke="#cf222e" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="422" y="199.8" font-size="10" fill="#cf222e" text-anchor="end">33.3 ms threshold</text>
+<line x1="64" y1="96" x2="64" y2="356" stroke="#8c959f" stroke-width="1"/>
+<line x1="64" y1="356" x2="424" y2="356" stroke="#8c959f" stroke-width="1"/>
+<rect x="72.0" y="252.3" width="20" height="103.7" rx="2" fill="#0969da"/>
+<rect x="96.0" y="249.0" width="20" height="107.0" rx="2" fill="#bf3989"/>
+<text x="94.0" y="372" font-size="11" fill="#1f2328" text-anchor="middle">Mean</text>
+<text x="82.0" y="248.3" font-size="9" fill="#0969da" text-anchor="middle">10.9</text>
+<text x="106.0" y="245.0" font-size="9" fill="#bf3989" text-anchor="middle">11.8</text>
+<rect x="132.0" y="252.4" width="20" height="103.6" rx="2" fill="#0969da"/>
+<rect x="156.0" y="251.3" width="20" height="104.7" rx="2" fill="#bf3989"/>
+<text x="154.0" y="372" font-size="11" fill="#1f2328" text-anchor="middle">P50</text>
+<text x="142.0" y="248.4" font-size="9" fill="#0969da" text-anchor="middle">10.9</text>
+<text x="166.0" y="247.3" font-size="9" fill="#bf3989" text-anchor="middle">11.2</text>
+<rect x="192.0" y="249.5" width="20" height="106.5" rx="2" fill="#0969da"/>
+<rect x="216.0" y="246.3" width="20" height="109.7" rx="2" fill="#bf3989"/>
+<text x="214.0" y="372" font-size="11" fill="#1f2328" text-anchor="middle">P95</text>
+<text x="202.0" y="245.5" font-size="9" fill="#0969da" text-anchor="middle">11.6</text>
+<text x="226.0" y="242.3" font-size="9" fill="#bf3989" text-anchor="middle">12.5</text>
+<rect x="252.0" y="248.0" width="20" height="108.0" rx="2" fill="#0969da"/>
+<rect x="276.0" y="221.4" width="20" height="134.6" rx="2" fill="#bf3989"/>
+<text x="274.0" y="372" font-size="11" fill="#1f2328" text-anchor="middle">P99</text>
+<text x="262.0" y="244.0" font-size="9" fill="#0969da" text-anchor="middle">12.1</text>
+<text x="286.0" y="217.4" font-size="9" fill="#bf3989" text-anchor="middle">22.2</text>
+<rect x="312.0" y="245.0" width="20" height="111.0" rx="2" fill="#0969da"/>
+<rect x="336.0" y="120.4" width="20" height="235.6" rx="2" fill="#bf3989"/>
+<text x="334.0" y="372" font-size="11" fill="#1f2328" text-anchor="middle">P99.9</text>
+<text x="322.0" y="241.0" font-size="9" fill="#0969da" text-anchor="middle">12.9</text>
+<text x="346.0" y="116.4" font-size="9" fill="#bf3989" text-anchor="middle">228</text>
+<rect x="372.0" y="242.6" width="20" height="113.4" rx="2" fill="#0969da"/>
+<rect x="396.0" y="116.8" width="20" height="239.2" rx="2" fill="#bf3989"/>
+<text x="394.0" y="372" font-size="11" fill="#1f2328" text-anchor="middle">Max</text>
+<text x="382.0" y="238.6" font-size="9" fill="#0969da" text-anchor="middle">13.7</text>
+<text x="406.0" y="112.8" font-size="9" fill="#bf3989" text-anchor="middle">248</text>
+<rect x="64" y="390" width="12" height="12" rx="2" fill="#0969da"/>
+<text x="82" y="400" font-size="11" fill="#1f2328">A1 baseline (n=4,127, 0 dropped, 100% Independent Flip)</text>
+<rect x="64" y="408" width="12" height="12" rx="2" fill="#bf3989"/>
+<text x="82" y="418" font-size="11" fill="#1f2328">B1 session (n=3,820, 2,024 dropped, 80.4% Composed Flip)</text>
+<text x="492" y="80" font-size="13" font-weight="600" fill="#1f2328">B1 intervals &gt;33.3 ms and mode transitions (0–45 s)</text>
+<rect x="553.1" y="96" width="108.0" height="260" fill="#fff1e5" opacity="0.9"/>
+<rect x="666.6" y="96" width="16.1" height="260" fill="#fff1e5" opacity="0.9"/>
+<rect x="691.1" y="96" width="200.9" height="260" fill="#fff1e5" opacity="0.9"/>
+<line x1="492" y1="356.0" x2="892" y2="356.0" stroke="#eaeef2" stroke-width="1"/>
+<text x="484" y="360.0" font-size="11" fill="#59636e" text-anchor="end">0</text>
+<line x1="492" y1="309.6" x2="892" y2="309.6" stroke="#eaeef2" stroke-width="1"/>
+<text x="484" y="313.6" font-size="11" fill="#59636e" text-anchor="end">50</text>
+<line x1="492" y1="263.1" x2="892" y2="263.1" stroke="#eaeef2" stroke-width="1"/>
+<text x="484" y="267.1" font-size="11" fill="#59636e" text-anchor="end">100</text>
+<line x1="492" y1="216.7" x2="892" y2="216.7" stroke="#eaeef2" stroke-width="1"/>
+<text x="484" y="220.7" font-size="11" fill="#59636e" text-anchor="end">150</text>
+<line x1="492" y1="170.3" x2="892" y2="170.3" stroke="#eaeef2" stroke-width="1"/>
+<text x="484" y="174.3" font-size="11" fill="#59636e" text-anchor="end">200</text>
+<line x1="492" y1="123.9" x2="892" y2="123.9" stroke="#eaeef2" stroke-width="1"/>
+<text x="484" y="127.9" font-size="11" fill="#59636e" text-anchor="end">250</text>
+<text x="492.0" y="372" font-size="11" fill="#1f2328" text-anchor="middle">0s</text>
+<text x="580.9" y="372" font-size="11" fill="#1f2328" text-anchor="middle">10s</text>
+<text x="669.8" y="372" font-size="11" fill="#1f2328" text-anchor="middle">20s</text>
+<text x="758.7" y="372" font-size="11" fill="#1f2328" text-anchor="middle">30s</text>
+<text x="847.6" y="372" font-size="11" fill="#1f2328" text-anchor="middle">40s</text>
+<text x="892.0" y="372" font-size="11" fill="#1f2328" text-anchor="middle">45s</text>
+<line x1="492" y1="96" x2="492" y2="356" stroke="#8c959f" stroke-width="1"/>
+<line x1="492" y1="356" x2="892" y2="356" stroke="#8c959f" stroke-width="1"/>
+<line x1="553.1" y1="96" x2="553.1" y2="356" stroke="#bc4c00" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="661.1" y1="96" x2="661.1" y2="356" stroke="#bc4c00" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="666.6" y1="96" x2="666.6" y2="356" stroke="#bc4c00" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="682.8" y1="96" x2="682.8" y2="356" stroke="#bc4c00" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="691.1" y1="96" x2="691.1" y2="356" stroke="#bc4c00" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="492" y1="325.0" x2="892" y2="325.0" stroke="#cf222e" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="555.2" y1="356" x2="555.2" y2="129.5" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="555.2" cy="129.5" r="3.2" fill="#bf3989"/>
+<line x1="555.7" y1="356" x2="555.7" y2="314.9" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="555.7" cy="314.9" r="3.2" fill="#bf3989"/>
+<line x1="558.3" y1="356" x2="558.3" y2="315.5" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="558.3" cy="315.5" r="3.2" fill="#bf3989"/>
+<line x1="659.6" y1="356" x2="659.6" y2="152.2" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="659.6" cy="152.2" r="3.2" fill="#bf3989"/>
+<line x1="660.2" y1="356" x2="660.2" y2="310.1" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="660.2" cy="310.1" r="3.2" fill="#bf3989"/>
+<line x1="668.8" y1="356" x2="668.8" y2="126.1" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="668.8" cy="126.1" r="3.2" fill="#bf3989"/>
+<line x1="669.6" y1="356" x2="669.6" y2="279.1" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="669.6" cy="279.1" r="3.2" fill="#bf3989"/>
+<line x1="669.9" y1="356" x2="669.9" y2="322.9" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="669.9" cy="322.9" r="3.2" fill="#bf3989"/>
+<line x1="670.2" y1="356" x2="670.2" y2="322.8" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="670.2" cy="322.8" r="3.2" fill="#bf3989"/>
+<line x1="680.9" y1="356" x2="680.9" y2="131.1" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="680.9" cy="131.1" r="3.2" fill="#bf3989"/>
+<line x1="681.5" y1="356" x2="681.5" y2="320.8" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="681.5" cy="320.8" r="3.2" fill="#bf3989"/>
+<line x1="682.4" y1="356" x2="682.4" y2="262.3" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="682.4" cy="262.3" r="3.2" fill="#bf3989"/>
+<line x1="682.8" y1="356" x2="682.8" y2="314.8" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="682.8" cy="314.8" r="3.2" fill="#bf3989"/>
+<line x1="693.1" y1="356" x2="693.1" y2="144.4" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="693.1" cy="144.4" r="3.2" fill="#bf3989"/>
+<line x1="693.8" y1="356" x2="693.8" y2="293.6" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="693.8" cy="293.6" r="3.2" fill="#bf3989"/>
+<line x1="694.1" y1="356" x2="694.1" y2="322.6" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="694.1" cy="322.6" r="3.2" fill="#bf3989"/>
+<line x1="694.5" y1="356" x2="694.5" y2="320.2" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="694.5" cy="320.2" r="3.2" fill="#bf3989"/>
+<line x1="694.8" y1="356" x2="694.8" y2="322.5" stroke="#bf3989" stroke-width="2" opacity="0.75"/>
+<circle cx="694.8" cy="322.5" r="3.2" fill="#bf3989"/>
+<rect x="492" y="390" width="12" height="12" rx="2" fill="#fff1e5" stroke="#bc4c00" stroke-width="0.8"/>
+<text x="510" y="400" font-size="11" fill="#1f2328">Composed: Flip window (5 mode transitions, dashed lines)</text>
+<circle cx="498" cy="414" r="3.5" fill="#bf3989"/>
+<text x="510" y="418" font-size="11" fill="#1f2328">B1 slow intervals &gt;33.333 ms (18 total; cluster at 7.1–7.5 s &amp; 18.9–22.8 s)</text>
+<text x="28" y="424" font-size="10.5" fill="#59636e">Source: docs/testing/2026-10-02-cyberpunk.json (exact recorded values, no outlier trimming). A1 had 0 intervals &gt;33.333 ms and 0 mode transitions.</text>
+</svg>
