@@ -40,7 +40,7 @@ $installedFiles = @(
     (Join-Path $installDir 'src\ZeroStutter.Core.psm1'),
     (Join-Path $installDir 'schema\profiles.schema.json')
 )
-foreach ($relativePath in @('ZeroStutter.exe', 'Build-Desktop.ps1', 'src\ZeroStutter.Desktop.cs', 'CONTRIBUTING.md', 'ROADMAP.md', 'Start-ZeroStutterSession.ps1', 'Restore-ZeroStutterSession.ps1', 'Launch-ZeroStutter.ps1', 'Start-ZeroStutter.cmd', 'Measure-ZeroStutter.ps1', 'src\ZeroStutter.Native.cs', 'src\ZeroStutter.Tuning.psm1', 'src\ZeroStutter.Power.psm1', 'src\ZeroStutter.Recovery.psm1', 'src\ZeroStutter.Measurement.psm1', 'LICENSE', 'README.md', 'docs\testing\2026-10-02-cyberpunk.md', 'docs\testing\2026-10-02-cyberpunk.json')) {
+foreach ($relativePath in @('ZeroStutter.exe', 'Build-Desktop.ps1', 'src\ZeroStutter.Desktop.cs', 'CONTRIBUTING.md', 'ROADMAP.md', 'Start-ZeroStutterSession.ps1', 'Restore-ZeroStutterSession.ps1', 'Launch-ZeroStutter.ps1', 'Start-ZeroStutter.cmd', 'Measure-ZeroStutter.ps1', 'src\ZeroStutter.Native.cs', 'src\ZeroStutter.Tuning.psm1', 'src\ZeroStutter.Power.psm1', 'src\ZeroStutter.Recovery.psm1', 'src\ZeroStutter.Measurement.psm1', 'LICENSE', 'README.md', 'docs\guide.md', 'docs\testing\2026-10-02-cyberpunk.md', 'docs\testing\2026-10-02-cyberpunk.json')) {
     $installedFiles += Join-Path $installDir $relativePath
 }
 # Profiles are editable user data. Keep a unique copy before removing the active

@@ -24,7 +24,7 @@ $packageFiles = @(
     'src\ZeroStutter.Power.psm1', 'src\ZeroStutter.Recovery.psm1', 'src\ZeroStutter.Measurement.psm1',
     'src\ZeroStutter.Desktop.cs', 'Build-Desktop.ps1',
     'schema\profiles.schema.json', 'uninstall.ps1', 'LICENSE', 'README.md', 'CONTRIBUTING.md', 'ROADMAP.md',
-    'docs\testing\2026-10-02-cyberpunk.md', 'docs\testing\2026-10-02-cyberpunk.json'
+    'docs\guide.md', 'docs\testing\2026-10-02-cyberpunk.md', 'docs\testing\2026-10-02-cyberpunk.json'
 )
 foreach ($relativePath in @($packageFiles) + @('profiles.json')) {
     $path = Join-Path $sourceDir $relativePath
